@@ -31,7 +31,7 @@ use function Livewire\on;
 #[ExtensionMeta(
     name: 'Steps',
     description: 'Work you do by hand, step by step: customers follow it like a parcel, give what you need, and say yes to the result.',
-    version: '1.0.0',
+    version: '1.0.1',
     author: 'Bloxent by Zrzur',
     url: 'https://github.com/bloxent/paymenter-steps',
     icon: 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cGF0aCBkPSJNOSA5N0g0NFY3M0g4MFY0OUgxMTlWMTE1SDlaIiBmaWxsPSIjOEU4N0UwIiBzdHJva2U9IiM4RTg3RTAiIHN0cm9rZS13aWR0aD0iOSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjE2IiB5PSIxMDIiIHdpZHRoPSIyMCIgaGVpZ2h0PSI3IiByeD0iMy41IiBmaWxsPSIjRUFFNkZDIi8+PHJlY3QgeD0iNTIiIHk9Ijc4IiB3aWR0aD0iMjAiIGhlaWdodD0iNyIgcng9IjMuNSIgZmlsbD0iI0VBRTZGQyIvPjxyZWN0IHg9Ijg5IiB5PSI1NCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjciIHJ4PSIzLjUiIGZpbGw9IiNFQUU2RkMiLz48cmVjdCB4PSI4MyIgeT0iNiIgd2lkdGg9IjM0IiBoZWlnaHQ9IjM1IiByeD0iOSIgZmlsbD0iI0YyQUI2MiIvPjxyZWN0IHg9Ijk1IiB5PSI2IiB3aWR0aD0iMTAiIGhlaWdodD0iMTQiIHJ4PSIzIiBmaWxsPSIjRkZEOEFFIi8+PC9zdmc+Cg==',
